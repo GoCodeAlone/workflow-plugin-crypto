@@ -1,0 +1,67 @@
+{
+  "actual_task_or_proof_or_registration": false,
+  "files": {
+    "bch-a.envelope.json": {
+      "bytes": 943,
+      "sha256": "60b6396602c2bd7bdf06cf7211c9535df2b845499a733412d5ee2ca78e6eaa6d"
+    },
+    "btc-a.envelope.json": {
+      "bytes": 943,
+      "sha256": "832ee4baabe50b7d1d7509ebfb400404b472312db9c7ecc403b00a7fd47821c7"
+    },
+    "btc-b.envelope.json": {
+      "bytes": 943,
+      "sha256": "236c673a308261020b0eb834d9762fdd858eccbaeb8e2e5a519b497369e824f7"
+    },
+    "cases.json": {
+      "bytes": 1344,
+      "sha256": "ec7933111f0e2b1cfacedd64bccdafce0de411152721fa4d8497044955256c28"
+    },
+    "expected-descriptor.json": {
+      "bytes": 48,
+      "sha256": "d29e85e38051f4d4e322e0f3e3e0b81bc1e4740f78fcd88324f7414b47def033"
+    },
+    "expected-results.json": {
+      "bytes": 2267,
+      "sha256": "e95378e88bb35bb13a11d1f3b89c478c3318e7ae911116c1d73e62c3f71bed65"
+    },
+    "input.schema.json": {
+      "bytes": 538,
+      "sha256": "156e8602c917318df3a2152b6df9cd04515027af09f5245b6ccb79394d5dc6b4"
+    },
+    "reject-chain-mismatch.envelope.json": {
+      "bytes": 943,
+      "sha256": "a0b7e385beb433fb3af415504c15aa52500fd3b8be0628b0ef0b6f78ef8c50a5"
+    },
+    "reject-duplicate-envelope-member.envelope.json": {
+      "bytes": 981,
+      "sha256": "f00c84d9dd85d670195eb1245f1b036e3598575fbef20bb6982d68292d88b477"
+    },
+    "reject-duplicate-input-member.envelope.json": {
+      "bytes": 962,
+      "sha256": "9b054a79cb82ccc170fce0faa4676759893ccef5b08dc5adeeb33fd1d969bd66"
+    },
+    "reject-expectation.envelope.json": {
+      "bytes": 943,
+      "sha256": "e22ef25636bad601f88832104362a02e3b4ee6eb7ec8136fd9fdd8dc01e65ad5"
+    },
+    "reject-wrong-shape.envelope.json": {
+      "bytes": 483,
+      "sha256": "259cff544e34ee2e1e1955bd5869c903f0d7e24248b007b8bc88d7fd5c6ac380"
+    },
+    "result.schema.json": {
+      "bytes": 1741,
+      "sha256": "ff865d09d1ac3715b0f6c38aba1ab9c723e52aecbb167740abe47560ad3bd368"
+    },
+    "vectors.json": {
+      "bytes": 1158,
+      "sha256": "b0812fa412255fa4c2e184ac2943de442de02d779d508315a601fae34f5b0c30"
+    }
+  },
+  "generator": "Python standard-library struct serialization and hashlib; not a transaction verifier or product implementation",
+  "nonce_bytes": 16,
+  "plugin_source": "afa43472c4110348bc1330f4895302c0c67f6998",
+  "serialization_bytes": 153,
+  "status": "EXPECTED_FIXTURE_DATA_ONLY_NO_PRODUCER_OR_PROOF_EXECUTED",
+  "synthetic_prefix_ascii": "workflow-crypto-synthetic-v2:"
+}
